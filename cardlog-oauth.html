@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>카드로그 로그인</title>
+</head>
+<body style="font-family:-apple-system,'Apple SD Gothic Neo',sans-serif;text-align:center;color:#333;padding-top:80px">
+<script>
+  // 네이버 로그인 콜백을 카드로그 앱으로 되돌려 보낸다 (커스텀 스킴은 iOS 앱이 가로챈다).
+  var q = window.location.search || "";
+  window.location.replace("cardlog://oauth/naver" + q);
+</script>
+<p>카드로그 앱으로 돌아가는 중…</p>
+<p style="color:#8B95A1;font-size:14px">돌아가지 않으면 이 창을 닫아 주세요.</p>
+</body>
+</html>
